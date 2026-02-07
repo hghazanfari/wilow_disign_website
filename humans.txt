@@ -1,0 +1,10 @@
+/* TEAM */
+Developer: Willow Design Team
+Website: https://www.willowdesign.ir
+Contact: willow_webDesign@gmail.com
+Location: Arak, Iran
+
+/* SITE */
+Last update: 2025-10-12
+Language: fa
+Technology: HTML5, CSS3, Bootstrap, JavaScript
